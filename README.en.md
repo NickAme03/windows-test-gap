@@ -4,9 +4,9 @@ A written criterion for finding one specific class of defect: tests that fail
 **only on Windows**, in the family of tools that read coding-agent transcripts.
 
 It is not a tool, it is a criterion. The value is not in searching, it is in
-knowing **where not to search**. Applied to four projects it produced two real
-defects, one clean pass and one project already covered, and its last run
-returned an empty list. That run is in here too.
+knowing **where not to search**. Applied to four projects it produced three real
+defects and one clean pass, and its last run returned an empty list. That run is
+in here too.
 
 The Italian version, which is the primary one, is [README.md](README.md).
 
@@ -114,10 +114,10 @@ Four projects verified with the matrix.
 | [junhoyeo/tokscale](https://github.com/junhoyeo/tokscale/issues/997) | 947 passed and 12 failed on Windows against 2461 passed and none failed on Ubuntu. **Three of the twelve were in the program**, not in its tests |
 | [phuryn/claude-usage](https://github.com/phuryn/claude-usage) | **clean**, eight green jobs out of eight. No report filed |
 
-Two defects out of four. The fourth is the case that explains the criterion best:
-it is clean because its tests **never assert on a path treated as a string**, and
-the only occurrence of the suspicious forms in the whole suite sits inside a
-comment.
+Three out of four produced something. The fourth is the case that explains the
+criterion best: it is clean because its tests **never assert on a path treated as
+a string**, and the only occurrence of the suspicious forms in the whole suite
+sits inside a comment.
 
 ## Where the criterion runs out
 

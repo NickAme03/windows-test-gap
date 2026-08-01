@@ -7,9 +7,9 @@ falliscono **solo su Windows** negli strumenti che leggono i transcript degli
 agenti di coding.
 
 Non e' uno strumento, e' un criterio. Il valore non sta nel cercare, sta nel
-sapere **dove non cercare**: su quattro progetti verificati ha prodotto due
-difetti veri, un verde pulito e un progetto gia' coperto, e all'ultima
-applicazione ha restituito una lista vuota. C'e' anche quella qui dentro.
+sapere **dove non cercare**: su quattro progetti verificati ha prodotto tre
+difetti veri e un verde pulito, e all'ultima applicazione ha restituito una lista
+vuota. C'e' anche quella qui dentro.
 
 ## Il difetto che cerca
 
@@ -117,10 +117,10 @@ Quattro progetti verificati con la matrice.
 | [junhoyeo/tokscale](https://github.com/junhoyeo/tokscale/issues/997) | 947 passati e 12 falliti su Windows contro 2461 passati e zero su Ubuntu. **Tre dei dodici erano nel programma**, non nei test |
 | [phuryn/claude-usage](https://github.com/phuryn/claude-usage) | **pulito**, otto job verdi su otto. Nessuna segnalazione |
 
-Due difetti su quattro. Il quarto e' il caso che conta di piu' per capire il
-criterio: e' pulito perche' i suoi test **non asseriscono mai su un percorso
-trattato come stringa**, e l'unica occorrenza delle forme sospette in tutta la
-suite sta dentro un commento.
+Tre su quattro hanno prodotto qualcosa. Il quarto e' il caso che conta di piu'
+per capire il criterio: e' pulito perche' i suoi test **non asseriscono mai su un
+percorso trattato come stringa**, e l'unica occorrenza delle forme sospette in
+tutta la suite sta dentro un commento.
 
 ## Dove il criterio si esaurisce
 
