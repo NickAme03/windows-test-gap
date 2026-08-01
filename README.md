@@ -1,5 +1,7 @@
 # windows-test-gap
 
+*In English: [README.en.md](README.en.md).*
+
 Un criterio scritto per trovare una classe precisa di difetti: i test che
 falliscono **solo su Windows** negli strumenti che leggono i transcript degli
 agenti di coding.
